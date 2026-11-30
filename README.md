@@ -13,3 +13,4 @@ Very little processing was required for this data set as it was already very cle
 
 ## Visualizations
 
+ ![caption label](https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/Latency%20Histogram.png)
