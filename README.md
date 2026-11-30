@@ -9,8 +9,14 @@ For my investigation, I pulled a dataset from Kaggle titled "Sleep Health & Dail
 
 ## Processing Steps
 
-Very little processing was required for this data set as it was already very clean and organized for my project. However, for my specific goal, I wanted to filter out individuals who used sleep aid medication because I did not want this variable to affect the results of my other variables being tested. I specifically wanted to isolate the effects of the individuals pre-bed routine variables. Having a mix of individuals who took or did not take sleep medication would make the results more difficult to analyze by making it unclear whether differences in sleep latency came from someone's pre-bed habits or from the medication itself.
+Very little processing was required for this data set as it was already very clean and organized for my project. However, for my specific goal, I wanted to filter out individuals who used sleep aid medication because I did not want this variable to affect the results of my other variables being tested. I specifically wanted to isolate the effects of the individuals pre-bed routine variables. Having a mix of individuals who took or did not take sleep medication would make the results more difficult to analyze by making it unclear whether differences in sleep latency came from someone's pre-bed habits or from the medication itself. After filtering the data, I was left with about 44,000 individual rows to work with.
 
-## Visualizations
+## Visualization
 
  ![caption label](https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/Latency%20Histogram.png)
+
+I made a histogram of the sleep latency values in order to visualize the distribution and check for any odd values or skews. The histogram shows that most people fall asleep within 10-30 minutes with the most values sitting at around 19 minutes and no strong skew to either side. 
+
+## Analysis
+
+
