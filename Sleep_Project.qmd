@@ -1,0 +1,73 @@
+---
+title: "Personal Data Set Project"
+author: "Owen Morris"
+format: pdf
+---
+
+# q
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse)
+library(ggplot2)
+library(dplyr)
+```
+
+```{r load_data}
+DATA <- read.csv("sleep_health_dataset.csv")
+```
+
+```{r data_clean}
+SleepData <- DATA %>%
+  filter(sleep_aid_used == 0)
+```
+
+```{r Latency_Histogram}
+ggplot(SleepData, aes(sleep_latency_mins)) + geom_histogram(binwidth = 2)
+```
+
+```{r ScreenTime}
+#| message: false
+ggplot(SleepData, aes(screen_time_before_bed_mins, sleep_latency_mins)) +
+  geom_hex(bins = 30) +
+  scale_fill_viridis_c() +
+  geom_smooth(method = "lm", color = "red", se = FALSE) 
+```
+
+```{r Caffeine}
+#| message: false
+ggplot(SleepData, aes(factor(caffeine_mg_before_bed), sleep_latency_mins)) +
+  geom_boxplot() +
+  labs(x = "Caffeine before bed (mg)", y = "Sleep latency (mins)")
+```
+
+```{r Stress}
+#| message: false
+ggplot(SleepData, aes(stress_score, sleep_latency_mins)) +
+  geom_hex(bins = 30) +
+  scale_fill_viridis_c() +
+  geom_smooth(method = "lm", color = "red", se = FALSE) 
+```
+
+```{r correlations}
+cor(SleepData[, c("screen_time_before_bed_mins", "caffeine_mg_before_bed", "stress_score")])
+SleepData %>%
+  select(screen_time_before_bed_mins, caffeine_mg_before_bed, stress_score) %>%
+  cor() %>%
+  round(3)
+```
+ 
+ 
+```{r multi}
+multi <- lm(sleep_latency_mins ~ screen_time_before_bed_mins + caffeine_mg_before_bed + stress_score, data = SleepData)
+summary(multi)
+par(mfrow = c(2, 2))
+plot(multi)
+
+```
+
+```{r test}
+scale_regression <- lm(scale(sleep_latency_mins) ~ scale(screen_time_before_bed_mins) +
+                 scale(caffeine_mg_before_bed) + scale(stress_score), data = SleepData)
+summary(scale_regression)
+plot(scale_regression)
+```
