@@ -30,6 +30,6 @@ One possible concern with visualizing the individual relationships this way is t
 
 To measure the association of each pre-bed variable with sleep latency while holding the others constant, I fit a multiple linear regression with screen time, caffeine, and stress as predictors. Holding the other variables fixed, for each additional 30 minutes of screen time, there was about 1.5 more minutes of sleep latency, each additional 100 mg of caffeine was about 3.5 more minutes, and each additional point of stress was about 0.75 more minutes. Because these variables are measured in different units, I also fit a model with standardized variables to compare their relative strength. Caffeine had the strongest association with sleep latency (0.32 standard deviations per standard deviation increase), followed by screen time (0.29) and stress (0.16). The three predictors explain about 21% of the variation in sleep latency (R^2 = 0.213). This means that while these pre-bed habits do have an affect, most of the variation in how long it takes people to fall asleep is explained by other factors outside this model.
 
-
+ ![caption label](https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/Multivariate%20Regression%20Plots.png)
 
 The diagnostic plots show no clear curvature or change in spread, and the residuals are approximately normal, so the model's assumptions appear reasonable. The banding in the plots comes from latency and caffeine being recorded in discrete values.
