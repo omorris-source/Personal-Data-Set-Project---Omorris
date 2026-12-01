@@ -25,3 +25,5 @@ I made a histogram of the sleep latency values in order to visualize the distrib
   </table>
 
 To visualize the relationship between each pre-bed routine variable and sleep latency, I plotted each one individually. Because screen time and stress were continuous, I used hexbin plots with a simple linear regression line to check that the relationship looked roughly linear. Both show a gradual upward trend as sleep latency goes up with both more screen time and more stress. Caffeine took only a few discrete values, so I used a boxplot instead. This visualization showed that the median latency rises as caffeine increases, which also suggests a linear relationship.
+
+One possible concern with visualizing the individual relationships this way is the potential that people have several of these habits at once. I used multiple regression, which estimates the association of each variable with sleep latency while holding the others constant. After mapping the correlation between the variables, the three predictors were nearly uncorrelated with each other all of them having a positive r values under 0.05, so there is no concern about multicollinearity.
