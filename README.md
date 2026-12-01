@@ -33,3 +33,7 @@ To measure the association of each pre-bed variable with sleep latency while hol
  ![caption label](https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/Multivariate%20Regression%20Plots.png)
 
 The diagnostic plots show no clear curvature or change in spread, and the residuals are approximately normal, so the model's assumptions appear reasonable. The banding in the plots comes from latency and caffeine being recorded in discrete values.
+
+## Descriptions of Code and Materials
+The raw data downloaded from the sources described above is contained in the sleep_health_dataset.csv file, while the code containing all the processing procedures and visualizations are contained in Sleep_Project.qmd file.
+
