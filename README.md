@@ -15,11 +15,13 @@ Very little processing was required for this data set as it was already very cle
 
  ![caption label](https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/Latency%20Histogram.png)
 
-I made a histogram of the sleep latency values in order to visualize the distribution and check for any odd values or skews. The histogram shows that most people fall asleep within 10-30 minutes with the most values sitting at around 19 minutes and no strong skew to either side. 
+I made a histogram of the sleep latency values in order to visualize the distribution and check for any odd values or skews. The histogram shows that most people fall asleep within 10-30 minutes with the peak sitting at around 19 minutes and only a very slight skew toward longer latencies.
 
 ## Analysis
 
 <table>
   <tr><td><img src="https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/ScreenTime%20vs%20Latency.png"></td><td><img src="https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/Caffeine%20vs%20Latency.png"></td><td><img src="https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/Stress%20vs%20Latency.png"></td></tr>
-   <tr><td>ScreenTime</td><td>Caffeine</td><td>Stress</td></tr>
+   <tr><td>ScreenTime vs Latency</td><td>Caffeine vs Latency</td><td>Stress vs Latency</td></tr>
   </table>
+
+To visualize the relationship between each pre-bed routine variable and sleep latency, I plotted each one individually. Because screen time and stress were continuous, I used hexbin plots with a simple linear regression line to check that the relationship looked roughly linear. Both show a gradual upward trend as sleep latency goes up with both more screen time and more stress. Caffeine took only a few discrete values, so I used a boxplot instead. This visualization showed that the median latency rises as caffeine increases, which also suggests a linear relationship.
