@@ -19,4 +19,7 @@ I made a histogram of the sleep latency values in order to visualize the distrib
 
 ## Analysis
 
-
+<table>
+  <tr><td><img src="https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/ScreenTime%20vs%20Latency.png"></td><td><img src="https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/Caffeine%20vs%20Latency.png"></td><td><img src="https://github.com/omorris-source/Personal-Data-Set-Project---Omorris/blob/main/Stress%20vs%20Latency.png"></td></tr>
+   <tr><td>ScreenTime</td><td>Caffeine</td><td>Stress</td></tr>
+  </table>
